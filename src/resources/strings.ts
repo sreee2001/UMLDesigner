@@ -1,0 +1,17 @@
+export const UI_TEXT = {
+  appTitle: "UML Designer",
+  appSubtitle: "Local-first UML, workflow, and software architecture diagrams",
+  newDiagram: "Create",
+  openDiagram: "Open",
+  duplicateDiagram: "Duplicate",
+  deleteDiagram: "Delete",
+  importDiagram: "Import JSON",
+  exportDiagram: "Export JSON",
+  exportAsImage: "Export PNG",
+  renameDiagram: "Rename",
+  saveStatusSaved: "All changes saved locally",
+  saveStatusSaving: "Saving...",
+  emptyState: "Create your first diagram to begin modeling.",
+  tutorialStart: "Start Tutorial",
+  tutorialDismiss: "Dismiss Tutorial",
+} as const;
